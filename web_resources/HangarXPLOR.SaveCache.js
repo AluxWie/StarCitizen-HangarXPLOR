@@ -16,7 +16,7 @@ HangarXPLOR.SaveCache = function(callback)
   
   delete HangarXPLOR._raw;
   
-  chrome.storage.local.clear(function() {
+  chrome.storage.local.clear(null, function() {
     chrome.storage.local.set(cacheItems);
   });
   
