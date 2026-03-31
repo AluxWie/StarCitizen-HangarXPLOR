@@ -268,7 +268,7 @@ HangarXPLOR._exportByName = HangarXPLOR._exportByName || {};
     
     // TODO: CSV support will need to be careful of user-entered data...
     var buffer = "Manufacture, Manufacture Code, Ship, Original Name, LTI, CCUd, Warbond, ID, Pledge, Cost, Date\n";
-    buffer = buffer + HangarXPLOR.GetShipList($target).map(function(ship) { return [ '"' + ship.manufacturer_name + "'", "'" + ship.manufacturer_code + "'", '"' + ship.ship_name + '"', '"' + ship.orig_name + '"', ship.lti, ship.ccud, ship.warbond, ship.pledge_id, '"' + ship.pledge_name + '"', '"' + ship.pledge_cost + '"', '"' + ship.pledge_date + '"' ].join(',')}).join('\n')
+    buffer = buffer + HangarXPLOR.GetShipList($target).map(function(ship) { return [ '"' + ship.manufacturer_name + '"', '"' + ship.manufacturer_code + '"', '"' + ship.ship_name + '"', '"' + ship.orig_name + '"', ship.lti, ship.ccud, ship.warbond, ship.pledge_id, '"' + ship.pledge_name + '"', '"' + ship.pledge_cost + '"', '"' + ship.pledge_date + '"' ].join(',')}).join('\n')
 
     $download.attr('href', 'data:text/csv;charset=utf-8,' + encodeURIComponent(buffer));
     $download.attr('download', 'shiplist_' + formatedCurDate + '.csv');

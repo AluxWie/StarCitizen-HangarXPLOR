@@ -8,7 +8,7 @@ HangarXPLOR.ParseUpgrade = function(pledgeName)
   // Added new upgrade titles types, disabled case check
 
   this.filters.is_upgrade = ( checkName.indexOf('upgrade') == 0 ||
-                              checkName.indexOf('upgrade') == checkName.length - 7 || checkName.search(/\upgrade\b/) >= 0 );
+                              checkName.indexOf('upgrade') == checkName.length - 7 || checkName.search(/\bupgrade\b/) >= 0 );
   
   if (this.filters.is_upgrade)
   {
